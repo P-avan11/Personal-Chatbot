@@ -56,7 +56,7 @@ Launch the server module using your terminal:
 
 Bash
 python app.py
-Note: The script will automatically trigger your system's default web browser and navigate directly to the hosted local instance at http://127.0.0.1:5000.
+Note: The script will automatically trigger your system's default web browser and navigate directly to the hosted local instance .
 
 🧠 How the Pipeline Works
 User Request Ingestion: The client types a string into the front-end UI text-field, which converts it to a standard JSON format and fires an asynchronous POST request to the /get_response route.
